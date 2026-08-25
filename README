@@ -1,0 +1,3 @@
+##Whats up! Here is what you need to change in the code to get it working properly:
+#API_KEY  (you need to create an account with openweathermap and paste the api key into the .env file (or the main file))
+#That should be it, and if you find any bugs feel free to contact me as this is my second push and first time using vscode altogether (first time I pushed my API key :/ )
