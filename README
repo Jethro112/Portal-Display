@@ -1,3 +1,11 @@
 ##Whats up! Here is what you need to change in the code to get it working properly:
 #API_KEY  (you need to create an account with openweathermap and paste the api key into the .env file (or the main file))
+
+- what your project is & what it does
+My project is a window that displays relevant daily information, Like weather, and date in a digestable format that is styled after the video game "portal 2".
+- a little bit about how you made it
+I downloaded vscode and started coding, mostly because of school starting and the need for a refresher. I used librays that were unfamiliar to me for the exporting of the .exe file.
+- how to download & run it
+Open my project homepage and click on releases, then open the program file with vscode or an IDE and input an API key from openweathermap.
+
 #That should be it, and if you find any bugs feel free to contact me as this is my second push and first time using vscode altogether (first time I pushed my API key :/ )
